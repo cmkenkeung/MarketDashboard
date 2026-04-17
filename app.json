@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "MarketDashboard",
-    "slug": "MarketDashboard",
+    "slug": "marketdashboard",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -44,8 +44,9 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "95751d4b-f869-4901-8220-50b892606ac6"
+        "projectId": "13e5aa87-52d3-4b0b-ae4c-50dfd2837e3b"
       }
-    }
+    },
+    "owner": "kkeung926"
   }
 }

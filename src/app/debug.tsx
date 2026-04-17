@@ -24,7 +24,6 @@ export default function DebugPage() {
         <Text style={styles.count}>{lines.length} entries</Text>
       </View>
 
-      {/* Log lines */}
       <ScrollView style={styles.scroll} contentContainerStyle={styles.scrollContent}>
         {lines.length === 0 ? (
           <Text style={styles.empty}>No log entries yet.</Text>
@@ -52,15 +51,15 @@ export default function DebugPage() {
             );
           })
         )}
-        <View style={{ height: 40 }}/>
+        <View style={{ height: 40 }} />
       </ScrollView>
 
       {/* Legend */}
       <View style={styles.legend}>
-        <View style={styles.legendItem}><View style={[styles.dot, { backgroundColor: "#4ade80" }]}/><Text style={styles.legendText}>Success</Text></View>
-        <View style={styles.legendItem}><View style={[styles.dot, { backgroundColor: "#f87171" }]}/><Text style={styles.legendText}>Error</Text></View>
-        <View style={styles.legendItem}><View style={[styles.dot, { backgroundColor: "#60a5fa" }]}/><Text style={styles.legendText}>Data received</Text></View>
-        <View style={styles.legendItem}><View style={[styles.dot, { backgroundColor: "#6b7280" }]}/><Text style={styles.legendText}>Info</Text></View>
+        <View style={styles.legendItem}><View style={[styles.dot, { backgroundColor: "#4ade80" }]} /><Text style={styles.legendText}>Success</Text></View>
+        <View style={styles.legendItem}><View style={[styles.dot, { backgroundColor: "#f87171" }]} /><Text style={styles.legendText}>Error</Text></View>
+        <View style={styles.legendItem}><View style={[styles.dot, { backgroundColor: "#60a5fa" }]} /><Text style={styles.legendText}>Data OK</Text></View>
+        <View style={styles.legendItem}><View style={[styles.dot, { backgroundColor: "#6b7280" }]} /><Text style={styles.legendText}>Info</Text></View>
       </View>
     </View>
   );
@@ -68,7 +67,6 @@ export default function DebugPage() {
 
 const styles = StyleSheet.create({
   container:      { flex: 1, backgroundColor: "#080c14" },
-
   header:         { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: 20, paddingTop: 60, paddingBottom: 16, borderBottomWidth: 1, borderBottomColor: "#1a2030" },
   backBtn:        { paddingVertical: 6, paddingRight: 12 },
   backText:       { color: "#00d4aa", fontSize: 15 },
@@ -88,7 +86,7 @@ const styles = StyleSheet.create({
   logTextSuccess: { color: "#4ade80" },
   logTextOk:      { color: "#60a5fa" },
 
-  legend:         { flexDirection: "row", justifyContent: "space-around", padding: 16, borderTopWidth: 1, borderTopColor: "#1a2030", backgroundColor: "#080c14" },
+  legend:         { flexDirection: "row", justifyContent: "space-around", padding: 16, borderTopWidth: 1, borderTopColor: "#1a2030" },
   legendItem:     { flexDirection: "row", alignItems: "center", gap: 6 },
   dot:            { width: 8, height: 8, borderRadius: 4 },
   legendText:     { color: "#4b5563", fontSize: 11 },
